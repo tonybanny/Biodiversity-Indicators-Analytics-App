@@ -1,0 +1,14 @@
+Term,Definition / use in workbook
+Indicator,"A measure based on verifiable data that conveys information about more than itself; may be a direct measure, proxy or composite."
+Metric / variable,A measured or modelled quantity that may be used as an input to an indicator; not necessarily an indicator by itself.
+Index,"A composite indicator formed by aggregating multiple measures, often with normalisation and weighting."
+Headline indicator (GBF),Minimum agreed set for tracking overall progress toward a GBF goal/target; metadata and status are defined through CBD decisions.
+Component indicator (GBF),Optional indicators covering elements of GBF goals and targets.
+Complementary indicator (GBF),Optional indicators for thematic or in-depth analysis of GBF goals and targets.
+Binary indicator (GBF),"Question-based country reporting, generally yes/no or categorical, to track whether specified actions or conditions exist."
+NCP,"Nature's Contributions to People, IPBES framing of beneficial and sometimes detrimental contributions of nature to people; includes 18 categories."
+CICES,"Common International Classification of Ecosystem Services; hierarchical classification of final ecosystem services in provisioning, regulation & maintenance and cultural sections."
+Direct CICES link,"The indicator measures a service flow or final service class (e.g. fish provision, pollination, recreation)."
+Indirect / underpinning CICES link,The indicator measures ecosystem state or pressure that underpins a service but does not measure the service flow itself.
+Transferability,"Potential to adopt an indicator elsewhere. Requires compatible definitions, data, scale, reference conditions, sampling and validation."
+Status labels,Established = published/maintained standard; Emerging = method or adoption evolving; Framework = conceptual/monitoring architecture; National/regional = locally defined but potentially adaptable.

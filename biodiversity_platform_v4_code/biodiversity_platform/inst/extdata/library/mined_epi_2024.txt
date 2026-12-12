@@ -1,0 +1,180 @@
+Estonia|75.3
+Luxembourg|75.0
+Germany|74.6
+Finland|73.7
+United Kingdom|72.7
+Sweden|70.5
+Norway|70.0
+Austria|69.0
+Switzerland|68.0
+Denmark|67.9
+Greece|67.4
+Netherlands|67.2
+France|67.1
+Belgium|66.7
+Malta|66.6
+Ireland|65.7
+Czech Republic|65.6
+Slovakia|65.0
+Poland|64.4
+Iceland|64.3
+Spain|64.2
+Lithuania|63.9
+Australia|63.0
+Croatia|62.6
+Slovenia|62.5
+Portugal|62.2
+Japan|61.7
+Canada|61.1
+Italy|60.5
+Hungary|60.1
+Latvia|59.9
+Belarus|58.1
+New Zealand|57.7
+United States of America|57.3
+Romania|57.2
+Suriname|56.6
+Bulgaria|56.3
+Bahamas|56.0
+Antigua and Barbuda|55.5
+Costa Rica|55.5
+Ukraine|54.6
+St. Vincent and Grenadines|54.1
+Cyprus|54.0
+Singapore|53.8
+Barbados|53.1
+Gabon|53.1
+Venezuela|53.1
+Brazil|53.0
+Panama|52.9
+Cuba|52.3
+Albania|52.1
+Trinidad and Tobago|52.1
+United Arab Emirates|52.0
+Oman|51.9
+Zimbabwe|51.7
+Ecuador|51.2
+Saint Lucia|51.0
+South Korea|51.0
+Taiwan|50.3
+Chile|50.0
+North Macedonia|50.0
+Timor-Leste|49.7
+Colombia|49.4
+Serbia|49.3
+Dominica|49.2
+Botswana|49.0
+Guyana|48.6
+Brunei Darussalam|48.5
+Jamaica|48.5
+Seychelles|48.2
+Israel|48.1
+Dominican Republic|47.6
+Montenegro|47.6
+Jordan|47.5
+Kazakhstan|47.5
+Belize|47.4
+Nicaragua|47.4
+Mauritius|47.3
+Qatar|47.2
+Georgia|46.9
+Argentina|46.8
+Samoa|46.8
+Peru|46.6
+Russia|46.5
+Zambia|46.1
+Grenada|46.0
+Fiji|45.8
+Tunisia|45.7
+Bosnia and Herzegovina|45.6
+Moldova|45.6
+Thailand|45.4
+Bolivia|44.9
+Kuwait|44.9
+Armenia|44.7
+Mexico|44.7
+Vanuatu|44.6
+Kiribati|44.1
+Uruguay|43.9
+Egypt|43.8
+Namibia|43.8
+Bhutan|43.3
+Senegal|43.3
+Tanzania|43.1
+South Africa|42.9
+Uzbekistan|42.9
+Marshall Islands|42.6
+Saudi Arabia|42.6
+Côte d'Ivoire|42.5
+Kyrgyzstan|42.2
+Algeria|41.9
+Solomon Islands|41.8
+Equatorial Guinea|41.6
+Guinea-Bissau|41.6
+Iran|41.6
+Burkina Faso|41.5
+El Salvador|41.5
+Malaysia|41.2
+Republic of Congo|41.2
+Turkmenistan|40.7
+Micronesia|40.6
+Azerbaijan|40.4
+Honduras|40.2
+Tonga|40.2
+Lebanon|40.1
+Angola|39.7
+Morocco|39.7
+Sierra Leone|39.7
+Niger|39.2
+Dem. Rep. Congo|39.0
+Paraguay|39.0
+Sri Lanka|38.7
+Mozambique|38.6
+Sudan|38.6
+Eswatini|38.5
+Central African Republic|38.3
+Cameroon|38.1
+Maldives|38.1
+Cabo Verde|37.9
+Comoros|37.9
+Türkiye|37.6
+Nigeria|37.5
+Benin|37.4
+Gambia|37.1
+Mongolia|37.0
+Kenya|36.9
+Ghana|36.6
+Lesotho|36.6
+Papua New Guinea|36.5
+Guinea|36.2
+Haiti|36.2
+Bahrain|35.9
+São Tomé and Príncipe|35.9
+Ethiopia|35.8
+China|35.5
+Uganda|35.4
+Chad|35.2
+Togo|35.2
+Malawi|34.9
+Mauritania|34.2
+Liberia|34.1
+Mali|33.9
+Indonesia|33.8
+Rwanda|33.4
+Burundi|33.0
+Nepal|32.9
+Guatemala|32.6
+Djibouti|32.2
+Philippines|32.0
+Tajikistan|31.9
+Cambodia|31.0
+Afghanistan|30.7
+Iraq|30.4
+Madagascar|29.9
+Eritrea|28.6
+Bangladesh|27.8
+India|27.6
+Myanmar|26.9
+Laos|26.1
+Pakistan|25.5
+Viet Nam|24.5

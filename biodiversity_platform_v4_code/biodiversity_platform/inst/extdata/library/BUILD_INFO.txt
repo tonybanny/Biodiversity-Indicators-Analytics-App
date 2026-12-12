@@ -1,0 +1,4 @@
+built: 2026-11-28 20:19:38.655518
+rows: 391260
+indicators: 125
+countries: 250

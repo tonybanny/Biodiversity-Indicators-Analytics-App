@@ -1,0 +1,12 @@
+name: biodiversity_Indicator_Analytics_platform
+title: biodiversity_platform
+username: tony8821
+account: tony8821
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18593331
+bundleId:
+url: https://tony8821.shinyapps.io/biodiversity_Indicator_Analytics_platform/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

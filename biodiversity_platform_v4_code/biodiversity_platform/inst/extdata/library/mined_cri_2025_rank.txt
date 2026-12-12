@@ -1,0 +1,174 @@
+Albania|42
+Algeria|148
+Angola|124
+Antigua and Barbuda|53
+Argentina|147
+Armenia|142
+Australia|85
+Austria|94
+Azerbaijan|132
+Bangladesh|31
+Barbados|161
+Belarus|164
+Belgium|18
+Belize|21
+Benin|119
+Bhutan|88
+Bolivia|74
+Bosnia and Herzegovina|99
+Botswana|149
+Brazil|101
+Bulgaria|24
+Burkina Faso|83
+Burundi|102
+Cambodia|25
+Cameroon|150
+Canada|120
+Cape Verde|116
+Central African Republic|103
+Chad|64
+Chile|144
+China|2
+Chinese Taipei|128
+Colombia|108
+Comoros|98
+Costa Rica|100
+Côte d'Ivoire|166
+Croatia|20
+Cyprus|71
+Czech Republic|97
+Democratic Republic of Congo|117
+Democratic Republic of Timor-Leste|95
+Denmark|106
+Djibouti|16
+Dominica|1
+Dominican Republic|78
+Ecuador|131
+Egypt|162
+El Salvador|72
+Estonia|55
+Eswatini|22
+Ethiopia|63
+Fiji|11
+Finland|110
+France|32
+Gabon|160
+Georgia|127
+Germany|48
+Ghana|140
+Greece|7
+Grenada|17
+Guatemala|52
+Guinea|158
+Guinea-Bissau|145
+Guyana|29
+Haiti|14
+Honduras|3
+Hungary|87
+India|6
+Indonesia|115
+Iraq|137
+Ireland|157
+Islamic Republic of Afghanistan|45
+Islamic Republic of Iran|66
+Israel|125
+Italy|5
+Jamaica|104
+Japan|122
+Jordan|156
+Kazakhstan|155
+Kenya|36
+Kiribati|70
+Korea, Republic of|143
+Kuwait|172
+Kyrgyz Republic|105
+Lao People's Democratic Republic|57
+Latvia|92
+Lebanon|141
+Lesotho|40
+Liberia|169
+Libya|171
+Lithuania|41
+Luxembourg|60
+Madagascar|67
+Malawi|34
+Malaysia|135
+Maldives|170
+Mali|84
+Malta|50
+Marshall Islands|89
+Mauritania|15
+Mauritius|152
+Mexico|112
+Micronesia|23
+Moldova|58
+Mongolia|19
+Montenegro|75
+Morocco|136
+Mozambique|39
+Myanmar|4
+Namibia|38
+Nepal|69
+Netherlands|86
+New Zealand|163
+Nicaragua|33
+Niger|27
+Nigeria|123
+North Macedonia|81
+Norway|154
+Oman|129
+Pakistan|56
+Panama|118
+Papua New Guinea|93
+Paraguay|91
+Peru|90
+Philippines|10
+Poland|114
+Portugal|12
+Puerto Rico|46
+Qatar|173
+Republic of Congo|134
+Romania|49
+Russia|62
+Rwanda|111
+Samoa|107
+Saudi Arabia|167
+Senegal|121
+Serbia|65
+Seychelles|130
+Sierra Leone|126
+Slovak Republic|82
+Slovenia|68
+Solomon Islands|44
+South Africa|79
+Spain|8
+Sri Lanka|59
+St. Kitts and Nevis|47
+St. Lucia|43
+St. Vincent and the Grenadines|73
+Sudan|80
+Suriname|151
+Sweden|159
+Switzerland|96
+Tajikistan|51
+Tanzania|113
+Thailand|30
+The Bahamas|28
+The Gambia|109
+Togo|146
+Tonga|26
+Trinidad and Tobago|139
+Tunisia|168
+Turkey|153
+Tuvalu|37
+Uganda|76
+Ukraine|138
+United Arab Emirates|174
+United Kingdom|61
+United States of America|13
+Uruguay|133
+Uzbekistan|165
+Vanuatu|9
+Vietnam|54
+Zambia|77
+Zimbabwe|35

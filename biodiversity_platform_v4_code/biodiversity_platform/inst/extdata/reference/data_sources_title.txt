@@ -1,0 +1,2 @@
+BIODIVERSITY DATASETS & REFERENCE DATABASES
+Curated source inventory extracted from the supplied GUARDEN D2.4 list. Includes data provenance, methods, potential indicator applications, transferability and cautions. Links should be checked for current access, version and licence before operational use.

@@ -1,0 +1,12 @@
+Field,Description
+Workbook title,Biodiversity Indicators Global Reference Database
+Version,1.0
+Prepared,28 November 2026
+Coverage,"Global, regional and national; terrestrial, freshwater, marine, urban, ecosystem services, wellbeing and policy"
+Record count,112
+Scope,"Curated reference register of indicators, indices, monitoring frameworks and selected national/regional examples."
+How to use,"Filter the Master Register by domain, organisation, SDG, GBF target, IPBES component, NCP, CICES section or maturity. Follow the source URL to the current official metadata."
+Important interpretation rule,"A link to an SDG, NCP or CICES class is marked direct only where the measured construct is genuinely aligned. Many biodiversity condition indicators only underpin ecosystem services."
+Crosswalk approach,IPBES NCP and CICES are related but not identical. Crosswalks are indicative and require expert validation for local application.
+Limitations,"This is a curated, annotated reference rather than an exhaustive census of every national indicator. Methods and metadata change; verify source pages before formal reporting."
+Additional data-source inventory,"See the “Biodiversity Data Sources” worksheet for an annotated, filterable register of 24 biodiversity, environmental-pressure and contextual datasets/resources, including source organisations, methods, coverage, indicator applications, URLs, transferability and caveats."

@@ -1,0 +1,12 @@
+name: biodiversity_indicators_intel_platform
+title: biodiversity_indicators_intel_platform
+username: tony8821
+account: tony8821
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18632620
+bundleId:
+url: https://tony8821.shinyapps.io/biodiversity_indicators_intel_platform/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

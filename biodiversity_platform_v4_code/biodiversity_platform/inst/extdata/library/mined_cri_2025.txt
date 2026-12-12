@@ -1,0 +1,174 @@
+Albania|10.362932
+Algeria|0.856397
+Angola|1.852373
+Antigua and Barbuda|8.502695
+Argentina|0.923601
+Armenia|1.000572
+Australia|4.657769
+Austria|3.793528
+Azerbaijan|1.561488
+Bangladesh|12.355940
+Barbados|0.253418
+Belarus|0.220857
+Belgium|14.709414
+Belize|14.001532
+Benin|2.088943
+Bhutan|4.507948
+Bolivia|5.601241
+Bosnia and Herzegovina|3.470865
+Botswana|0.844738
+Brazil|3.267550
+Bulgaria|13.575688
+Burkina Faso|4.859705
+Burundi|3.259526
+Cambodia|13.529287
+Cameroon|0.825724
+Canada|2.026430
+Cape Verde|2.310825
+Central African Republic|3.235855
+Chad|6.509402
+Chile|0.961041
+China|31.321553
+Chinese Taipei|1.703881
+Colombia|2.925803
+Comoros|3.571219
+Costa Rica|3.405372
+Côte d'Ivoire|0.188153
+Croatia|14.034918
+Cyprus|5.980169
+Czech Republic|3.652007
+Democratic Republic of Congo|2.163694
+Democratic Republic of Timor-Leste|3.782305
+Denmark|3.003428
+Djibouti|14.863722
+Dominica|56.710660
+Dominican Republic|5.262035
+Ecuador|1.605237
+Egypt|0.222483
+El Salvador|5.887742
+Estonia|8.253292
+Eswatini|13.778490
+Ethiopia|6.537580
+Fiji|17.062290
+Finland|2.672137
+France|12.140039
+Gabon|0.281536
+Georgia|1.732981
+Germany|9.633009
+Ghana|1.034207
+Greece|20.207523
+Grenada|14.754235
+Guatemala|9.057334
+Guinea|0.414886
+Guinea-Bissau|0.958269
+Guyana|12.536870
+Haiti|15.877724
+Honduras|29.586315
+Hungary|4.508919
+India|20.641212
+Indonesia|2.315570
+Iraq|1.121114
+Ireland|0.418334
+Islamic Republic of Afghanistan|10.028003
+Islamic Republic of Iran|6.279654
+Israel|1.791387
+Italy|25.301962
+Jamaica|3.232628
+Japan|1.958019
+Jordan|0.454190
+Kazakhstan|0.475152
+Kenya|11.464339
+Kiribati|6.045462
+Korea, Republic of|0.981113
+Kuwait|0.009841
+Kyrgyz Republic|3.091775
+Lao People's Democratic Republic|7.740774
+Latvia|4.073726
+Lebanon|1.033220
+Lesotho|10.722609
+Liberia|0.130484
+Libya|0.052200
+Lithuania|10.449151
+Luxembourg|6.932159
+Madagascar|6.255572
+Malawi|11.597072
+Malaysia|1.349197
+Maldives|0.069067
+Mali|4.787280
+Malta|9.401983
+Marshall Islands|4.402461
+Mauritania|15.502176
+Mauritius|0.661388
+Mexico|2.471423
+Micronesia|13.651185
+Moldova|7.440098
+Mongolia|14.421988
+Montenegro|5.459267
+Morocco|1.140244
+Mozambique|10.809327
+Myanmar|28.467799
+Namibia|11.277254
+Nepal|6.166098
+Netherlands|4.590555
+New Zealand|0.221411
+Nicaragua|12.023248
+Niger|12.953068
+Nigeria|1.862427
+North Macedonia|4.932151
+Norway|0.524146
+Oman|1.656807
+Pakistan|7.953681
+Panama|2.127513
+Papua New Guinea|4.063188
+Paraguay|4.095149
+Peru|4.125336
+Philippines|18.745595
+Poland|2.342949
+Portugal|16.949552
+Puerto Rico|9.903933
+Qatar|0.004266
+Republic of Congo|1.448759
+Romania|9.407510
+Russia|6.581661
+Rwanda|2.659275
+Samoa|2.947800
+Saudi Arabia|0.177879
+Senegal|2.021929
+Serbia|6.451620
+Seychelles|1.609839
+Sierra Leone|1.786528
+Slovak Republic|4.881210
+Slovenia|6.181995
+Solomon Islands|10.123968
+South Africa|5.048749
+Spain|19.813820
+Sri Lanka|7.021801
+St. Kitts and Nevis|9.880286
+St. Lucia|10.200262
+St. Vincent and the Grenadines|5.798849
+Sudan|5.037058
+Suriname|0.685892
+Sweden|0.366060
+Switzerland|3.674351
+Tajikistan|9.112756
+Tanzania|2.398965
+Thailand|12.477545
+The Bahamas|12.827175
+The Gambia|2.790938
+Togo|0.939060
+Tonga|13.394748
+Trinidad and Tobago|1.071876
+Tunisia|0.157001
+Turkey|0.600426
+Tuvalu|11.421067
+Uganda|5.314353
+Ukraine|1.078113
+United Arab Emirates|0.000129
+United Kingdom|6.904888
+United States of America|16.783348
+Uruguay|1.534079
+Uzbekistan|0.217189
+Vanuatu|19.104340
+Vietnam|8.405860
+Zambia|5.294369
+Zimbabwe|11.529970

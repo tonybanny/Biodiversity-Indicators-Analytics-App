@@ -1,0 +1,126 @@
+Qatar|11.73
+Luxembourg|10.12
+Mongolia|7.53
+United States|7.05
+Estonia|6.67
+Canada|6.62
+Latvia|6.52
+Denmark|6.45
+Lithuania|5.71
+Malta|5.66
+Slovenia|5.39
+Russia|5.39
+Austria|5.38
+South Korea|5.11
+Czech Republic|5.05
+Sweden|5.05
+Oman|4.94
+Montenegro|4.93
+Belgium|4.82
+Bhutan|4.77
+Croatia|4.76
+Antigua and Barbuda|4.72
+Barbados|4.49
+France|4.45
+Norway|4.41
+Poland|4.34
+Portugal|4.26
+Serbia|4.25
+Turkmenistan|4.23
+Belarus|4.12
+Malaysia|4.11
+Slovakia|4.02
+Cyprus|4.00
+Israel|3.98
+Italy|3.97
+Mauritius|3.96
+Japan|3.94
+Switzerland|3.87
+Germany|3.78
+Tonga|3.76
+Chile|3.76
+China|3.76
+Grenada|3.68
+Greece|3.56
+United Kingdom|3.41
+North Macedonia|3.39
+Turkey|3.18
+Spain|3.18
+Fiji|3.12
+Romania|3.05
+Saint Lucia|2.72
+Argentina|2.67
+Mexico|2.65
+Costa Rica|2.62
+Bolivia|2.57
+South Africa|2.56
+Thailand|2.46
+Brazil|2.44
+Albania|2.40
+Paraguay|2.37
+Peru|2.32
+Dominican Republic|2.30
+Vietnam|2.30
+Uzbekistan|2.30
+Samoa|2.29
+Lebanon|2.16
+El Salvador|2.15
+Botswana|2.15
+Iraq|2.02
+Jamaica|1.95
+Venezuela|1.93
+Ghana|1.90
+Central African Republic|1.89
+Colombia|1.85
+Eswatini|1.82
+Guinea|1.75
+Cuba|1.70
+Indonesia|1.66
+Tunisia|1.63
+Cambodia|1.58
+Senegal|1.50
+Liberia|1.45
+Jordan|1.38
+Philippines|1.37
+Egypt|1.36
+Sri Lanka|1.27
+Sudan|1.27
+Zimbabwe|1.24
+Niger|1.17
+Chad|1.17
+Ivory Coast|1.15
+Burkina Faso|1.14
+India|1.13
+Palestine|1.11
+Zambia|1.11
+Myanmar|1.10
+Mali|1.10
+Togo|1.07
+Uganda|1.06
+Benin|1.04
+Tajikistan|1.03
+Cameroon|1.03
+Kenya|0.99
+Sierra Leone|0.97
+Congo|0.97
+Tanzania|0.97
+Laos|0.94
+Bangladesh|0.91
+Timor-Leste|0.89
+Nepal|0.89
+Ethiopia|0.88
+Rwanda|0.81
+Somalia|0.80
+Syria|0.80
+Malawi|0.78
+Afghanistan|0.77
+Nigeria|0.74
+Pakistan|0.72
+Eritrea|0.71
+Angola|0.71
+Madagascar|0.67
+Congo, Democratic Republic of|0.65
+Haiti|0.62
+Burundi|0.62
+Mozambique|0.59
+Yemen|0.51

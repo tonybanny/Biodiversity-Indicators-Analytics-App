@@ -1,0 +1,65 @@
+---
+title: "`r params$payload$title`"
+subtitle: "Policy brief · `r params$payload$subtitle`"
+author: "`r paste(c(params$payload$author, params$payload$org)[nzchar(c(params$payload$author, params$payload$org))], collapse = ' · ')`"
+date: "`r params$payload$generated`"
+params:
+  payload: NULL
+---
+
+```{r setup, include = FALSE}
+P <- params$payload
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE, fig.align = "center", dpi = 160, fig.height = 3.4, dev = "png")
+sc <- P$scorecard
+is_docx <- identical(knitr::pandoc_to(), "docx")
+```
+
+```{r key-messages, results = "asis"}
+cat("# Key messages\n\n")
+n <- table(factor(sc$status, levels = names(STATUS_COLS)))
+cat(sprintf("- **%d of %d** monitored series are deteriorating and **%d** improving across %s (%d–%d).\n",
+            n[["Deteriorating"]], nrow(sc), n[["Improving"]], paste(P$countries, collapse = ", "), min(P$years), max(P$years)))
+worst <- sc[sc$status == "Deteriorating", ]; worst <- worst[order(worst$change), ]
+if (nrow(worst)) cat(sprintf("- Largest concern: **%s** in %s (%s since %d).\n", worst$label[1], worst$country[1], fmt_pct(worst$change[1]), worst$first_year[1]))
+best <- sc[sc$status == "Improving", ]; best <- best[order(-best$change), ]
+if (nrow(best)) cat(sprintf("- Strongest progress: **%s** in %s (%s).\n", best$label[1], best$country[1], fmt_pct(best$change[1])))
+if (!is.null(P$targets) && nrow(P$targets)) {
+  off <- P$targets[P$targets$status %in% c("Insufficient progress", "Moving away"), ]
+  cat(sprintf("- Targets: %d of %d assessed targets are off track%s.\n", nrow(off), nrow(P$targets),
+              if (nrow(off)) paste0(" (e.g. ", off$target[1], ")") else ""))
+}
+if ("modelled" %in% P$provenance$data_type) cat("- *Note: some series are modelled placeholders and are shown for illustration only.*\n") else cat("- *All values are real observations (data library, live APIs or uploads).*\n")
+if (length(P$global)) for (g in utils::head(P$global, 3)) cat(sprintf("- *Global context — %s:* world median %s %s in %d across %d countries; %.0f%% of countries %s.\n",
+  g$meta$name, format(signif(g$world_median, 3), big.mark = ","), g$meta$unit, g$year, g$n, g$improving, if (g$meta$dir == 0) "increasing" else "improving"))
+cat("\n")
+```
+
+```{r scorecard, fig.height = max(2.6, 0.24 * nrow(sc) + 1.2)}
+if (nrow(sc)) print(gg_scorecard(dplyr::mutate(sc, label = if (length(P$countries) > 1) paste0(label, " — ", country) else label)))
+```
+
+```{r key-charts, results = "asis"}
+cat("# What the evidence shows\n\n")
+pick <- unique(c(if (nrow(worst)) worst$id[1], if (nrow(best)) best$id[1], vapply(P$per, `[[`, "", "id")))[1:min(3, length(P$per))]
+for (id in stats::na.omit(pick)) {
+  p <- Filter(function(x) x$id == id, P$per)[[1]]; cc <- p$countries[[1]]
+  print(gg_trend(cc$data, p$meta, cc$country, cc$fit)); cat("\n\n")
+}
+if (!is.null(P$targets) && nrow(P$targets)) { print(gg_targets(P$targets)); cat("\n\n") }
+```
+
+```{r options, results = "asis"}
+cat("# Options for decision-makers\n\n")
+det <- unique(sc$theme[sc$status == "Deteriorating"]); if (!length(det)) det <- unique(sc$theme)[1]
+for (th in utils::head(det, 3)) {
+  o <- POLICY_OPTIONS[[th]] %||% POLICY_OPTIONS[["Conservation Responses"]]
+  cat("**", th, "**\n\n", paste0("- ", o, collapse = "\n"), "\n\n", sep = "")
+}
+cat("> Options are evidence-informed starting points aligned with the Kunming-Montreal Global Biodiversity Framework; national context, costs and equity impacts must be assessed before adoption.\n\n")
+```
+
+```{r sources, results = "asis"}
+cat("# Sources\n\n")
+if (nrow(P$citations)) cat(paste0("- ", P$citations$apa, collapse = "\n"), "\n\n")
+cat("*", P$platform_citation, "*\n", sep = "")
+```
